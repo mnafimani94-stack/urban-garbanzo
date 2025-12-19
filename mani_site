@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>مانی | معرفی شخصی</title>
+
+<!-- فونت فارسی وزیر -->
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg-glow"></div>
+
+<header class="hero reveal">
+  <h1>مانی</h1>
+  <p>سایت معرفی شخصی | مدرن، معنوی، خاص</p>
+
+  <div class="buttons">
+    <a href="https://instagram.com/" target="_blank">اینستاگرام</a>
+    <a href="tel:09123456789">تماس</a>
+    <a href="entezar.html">دل‌نوشته انتظار</a>
+  </div>
+</header>
+
+<section class="card reveal">
+  <h2>درباره من</h2>
+  <p>
+در جهانی پر از هیاهو، دل‌هایی هستند که هنوز به نور امید بسته‌اند.
+این فضا یادآور انتظار، آرامش و ایمان است؛
+یادآور نوری که خواهد آمد و جهان را از عدل و حقیقت پر خواهد کرد.
+  </p>
+</section>
+
+<section class="card reveal">
+  <h2>گالری</h2>
+  <div class="gallery">
+    <div class="img-box reveal"><img src="img1.png"></div>
+    <div class="img-box reveal"><img src="img2.png"></div>
+    <div class="img-box reveal"><img src="img3.png"></div>
+  </div>
+</section>
+
+<section class="card reveal">
+  <h2>دعای فرج</h2>
+  <audio controls>
+    <source src="doa.mp3" type="audio/mpeg">
+  </audio>
+</section>
+
+<section class="ayah reveal">
+﴿ أَلَا إِنَّ نَصْرَ اللَّهِ قَرِيبٌ ﴾
+</section>
+
+<footer class="reveal">
+© 2025 Mani
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
